@@ -32,7 +32,7 @@ export default function Home() {
     phoneDisplay: "55 2948 4603",
     phoneRaw: "5529484603",
     whatsappUrl: "https://wa.me/525529484603?text=Hola,%20necesito%20asesor%C3%ADa%20para%20la%20recuperaci%C3%B3n%20de%20mis%20fondos.",
-    address: "INSURGENTES SUR 762 COL. DEL VALLE C.P. 03100, CDMX.",
+    address: "Juan Salvador Agraz 101, Contadero, Cuajimalpa de Morelos, 05348 Ciudad de México, CDMX",
   };
 
   return (
@@ -42,7 +42,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-2">
           <div className="flex items-center gap-2 text-center sm:text-left font-medium">
             <ShieldCheck className="w-4 h-4 text-amber-400 shrink-0" />
-            <span>ORGANISMO NACIONAL DE ASISTENCIA Y ASESORÍA JURÍDICA A VÍCTIMAS DE FRAUDE</span>
+            <span>ORGANISMO GUBERNAMENTAL DE ASISTENCIA Y ASESORÍA JURÍDICA A VÍCTIMAS DE FRAUDE</span>
           </div>
           <div className="flex items-center gap-4">
             <a href={`tel:${site.phoneRaw}`} className="hover:text-amber-300 transition-colors flex items-center gap-1.5 font-bold text-white">
@@ -72,7 +72,7 @@ export default function Home() {
                 {site.name}
               </h1>
               <p className="text-[10px] sm:text-xs text-slate-500 font-semibold tracking-wider uppercase truncate">
-                REGISTRO & DEFENSA PATRIMONIAL EN MÉXICO
+                REGISTRO GUBERNAMENTAL & DEFENSA PATRIMONIAL EN MÉXICO
               </p>
             </div>
           </div>
@@ -98,7 +98,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 text-slate-100 text-xs font-semibold uppercase tracking-wider mb-6 shadow-sm">
               <Building className="w-4 h-4 text-amber-400 shrink-0" />
-              <span>INSTITUCIÓN PRIVADA DE ASISTENCIA Y ASESORÍA LEGAL</span>
+              <span>INSTITUCIÓN GUBERNAMENTAL DE ASISTENCIA Y ASESORÍA LEGAL</span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-slate-950 mb-6 leading-tight max-w-4xl mx-auto">
@@ -241,7 +241,7 @@ export default function Home() {
                   Misión
                 </h4>
                 <p className="text-slate-600 text-sm leading-relaxed font-normal flex-1">
-                  Brindar apoyo y soluciones efectivas a víctimas de fraudes digitales, ayudándolas a recuperar su dinero y confianza mediante un servicio especializado y empático. Nos comprometemos a usar todas las herramientas legales y tecnológicas a nuestro alcance para combatir el fraude digital y defender los intereses de nuestros clientes de manera justa y profesional.
+                  Brindar apoyo y soluciones efectivas a víctimas de fraudes digitales, ayudándolas a recuperar su dinero y confianza mediante un servicio especializado y empático. Nos comprometemos a usar todas las herramientas legales y tecnológicas a nuestro alcance para combatir el fraude digital y defender los intereses de los ciudadanos de manera justa y profesional.
                 </p>
               </div>
 
@@ -265,7 +265,7 @@ export default function Home() {
                   Objetivo
                 </h4>
                 <p className="text-slate-600 text-sm leading-relaxed font-normal flex-1">
-                  Proporcionar un proceso de recuperación de dinero eficiente y accesible, con una tasa de éxito que permita a las víctimas de fraudes digitales recibir un apoyo integral. Queremos educar, informar y asistir a nuestros clientes, mientras fortalecemos sus capacidades para prevenir futuros incidentes.
+                  Proporcionar un proceso de recuperación de dinero eficiente y accesible, con una tasa de éxito que permita a las víctimas de fraudes digitales recibir un apoyo integral. Queremos educar, informar y asistir a los ciudadanos, mientras fortalecemos sus capacidades para prevenir futuros incidentes.
                 </p>
               </div>
             </div>
@@ -293,7 +293,7 @@ export default function Home() {
                 Inversiones Fraudulentas
               </h4>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Logramos devolver fondos perdidos a clientes afectados por esquemas de inversión falsos, plataformas fantasma y esquemas piramidales, colaborando con entidades regulatorias e instituciones bancarias.
+                Logramos devolver fondos perdidos a ciudadanos afectados por esquemas de inversión falsos, plataformas fantasma y esquemas piramidales, colaborando con entidades regulatorias e instituciones bancarias.
               </p>
             </div>
 
@@ -305,7 +305,7 @@ export default function Home() {
                 Comercio en Línea
               </h4>
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                Hemos ayudado a clientes a recuperar dinero perdido en compras no entregadas o servicios no prestados, negociando directamente con plataformas de pago y pasarelas financieras.
+                Hemos ayudado a ciudadanos a recuperar dinero perdido en compras no entregadas o servicios no prestados, negociando directamente con plataformas de pago y pasarelas financieras.
               </p>
             </div>
 
@@ -350,7 +350,7 @@ export default function Home() {
                   <FileText className="w-5 h-5 text-amber-400" />
                   <h4 className="font-serif text-lg font-bold text-white uppercase">Transparencia</h4>
                 </div>
-                <p className="text-slate-300 text-xs leading-relaxed">Mantenemos a nuestros clientes informados en cada etapa del proceso, con comunicación clara y honesta sobre los avances.</p>
+                <p className="text-slate-300 text-xs leading-relaxed">Mantenemos a los ciudadanos informados en cada etapa del proceso, con comunicación clara y honesta sobre los avances.</p>
               </div>
 
               <div className="p-6 rounded bg-slate-800/80 border border-slate-700">
@@ -382,7 +382,7 @@ export default function Home() {
                   <Lock className="w-5 h-5 text-amber-400" />
                   <h4 className="font-serif text-lg font-bold text-white uppercase">Confidencialidad</h4>
                 </div>
-                <p className="text-slate-300 text-xs leading-relaxed">Respetamos la privacidad y seguridad de la información de nuestros clientes, protegiendo sus datos durante todo el proceso.</p>
+                <p className="text-slate-300 text-xs leading-relaxed">Respetamos la privacidad y seguridad de la información de los ciudadanos, protegiendo sus datos durante todo el proceso.</p>
               </div>
 
               <div className="p-6 rounded bg-slate-800/80 border border-slate-700 sm:col-span-2 lg:col-span-2">
@@ -390,7 +390,7 @@ export default function Home() {
                   <BookOpen className="w-5 h-5 text-amber-400" />
                   <h4 className="font-serif text-lg font-bold text-white uppercase">Educación y Prevención</h4>
                 </div>
-                <p className="text-slate-300 text-xs leading-relaxed">Nos esforzamos no solo en la recuperación de fondos, sino también en educar a nuestros clientes para que reconozcan y eviten futuros fraudes, fomentando una comunidad más informada y segura.</p>
+                <p className="text-slate-300 text-xs leading-relaxed">Nos esforzamos no solo en la recuperación de fondos, sino también en educar a la población para que reconozca y evite futuros fraudes, fomentando una comunidad más informada y segura.</p>
               </div>
             </div>
           </div>

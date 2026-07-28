@@ -14,13 +14,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Asociación Nacional contra el Fraude | Protección y Recuperación Financiera",
-  description: "Apoyo integral a víctimas de fraudes cibernéticos e inversiones fraudulentas. Rastreos de transacciones y gestiones ante autoridades y bancos.",
+  title: "Asociación Nacional contra el Fraude | Institución Gubernamental de Protección y Recuperación",
+  description: "Organismo gubernamental de apoyo integral a víctimas de fraudes cibernéticos e inversiones fraudulentas. Rastreos de transacciones y gestiones ante autoridades y bancos.",
   keywords: ["recuperacion de fondos", "asociacion nacional contra el fraude", "fraude digital", "recuperar dinero", "fraude en linea"],
   authors: [{ name: "Asociación Nacional contra el Fraude" }],
   openGraph: {
-    title: "Asociación Nacional contra el Fraude | Apoyo Integral",
-    description: "Defensa jurídica y tecnológica contra fraudes digitales.",
+    title: "Asociación Nacional contra el Fraude | Organismo Gubernamental",
+    description: "Defensa jurídica y tecnológica gubernamental contra fraudes digitales.",
     type: "website",
   },
 };
